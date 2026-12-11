@@ -2,48 +2,73 @@
 <h1 align="center">Omar Mosleh</h1>
 
 <h3 align="center">
-Software Engineering Student | Artificial Intelligence
+Software Engineering Undergraduate
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Software+Engineering;Artificial+Intelligence;Agentic+AI;Building+Intelligent+Solutions" />
+Artificial Intelligence • Software Development • Agentic AI
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=450&lines=Software+Engineering+Student;Exploring+Artificial+Intelligence;Learning.+Building.+Improving." />
 </p>
 
 ---
 
 ## About Me
 
-I am a Software Engineering student at Istanbul Aydın University with a strong interest in artificial intelligence, software development, and intelligent systems.
+I am a first-year Software Engineering student at Istanbul Aydın University, Türkiye.
 
-My goal is to develop innovative software solutions that solve real-world problems through technology and artificial intelligence.
+I am developing my programming and problem-solving skills while exploring artificial intelligence, intelligent systems, and modern software development.
 
-## Areas of Interest
+My long-term goal is to build reliable software and AI-powered solutions that address real-world challenges.
 
-- Software Engineering
-- Artificial Intelligence
-- Agentic AI
-- Software Development
-- Intelligent Systems
+## Education
 
-## Programming Languages
+**Istanbul Aydın University**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c" />
-</p>
+B.Sc. in Software Engineering  
+2026 – Present | Istanbul, Türkiye
 
-## Development Tools
+## Technical Skills
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,github" />
-</p>
+**Programming Languages**
+
+![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=58A6FF)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=58A6FF)
+
+**Development Environment**
+
+![VS Code](https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logoColor=58A6FF)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=58A6FF)
 
 
-## GitHub Activity
+
+## Current Focus
+
+- Programming fundamentals and problem-solving
+- Python development
+- Software engineering principles
+- Artificial intelligence and AI agents
+
+
+
+## Connect With Me
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Omar-M-Mosleh&theme=github-dark&hide_border=true" />
+  <a href="https://github.com/Omar-M-Mosleh">
+    <img src="https://img.shields.io/badge/GitHub-163354?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/with.omarr/">
+    <img src="https://img.shields.io/badge/Instagram-163354?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="mailto:omarpriv12390@gmail.com">
+    <img src="https://img.shields.io/badge/Email-163354?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
+---
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Omar-M-Mosleh&theme=github-dark-blue&hide_border=true" />
+  <i>Committed to continuous learning and building meaningful technology.</i>
 </p>
