@@ -37,23 +37,13 @@ My goal is to develop innovative software solutions that solve real-world proble
   <img src="https://skillicons.dev/icons?i=vscode,github" />
 </p>
 
-## GitHub Analytics
+
+## GitHub Activity
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Omar-M-Mosleh&show_icons=true&theme=github_dark&hide_border=true" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omar-M-Mosleh&layout=compact&theme=github_dark&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Omar-M-Mosleh&theme=github-dark&hide_border=true" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Omar-M-Mosleh&theme=github-dark-blue&hide_border=true" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Omar-M-Mosleh&style=flat-square&color=blue&label=Profile+Views" />
-</p>
-
-<p align="center">
-  <i>Engineering the future through code and intelligence.</i>
 </p>
